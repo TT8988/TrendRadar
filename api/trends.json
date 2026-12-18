@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:20:55.453665+08:00",
-  "total_titles_processed": 687,
+  "generated_at": "2026-12-18T21:42:46.906977+08:00",
+  "total_titles_processed": 920,
   "failed_sources": [],
   "trends": [
     {
@@ -13,11 +13,12 @@
           "source": "知乎",
           "ranks": [
             3,
-            2
+            2,
+            20
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[08时16分 ~ 14时20分]"
+          "appearance_count": 4,
+          "time_info": "[08时16分 ~ 21时42分]"
         },
         {
           "title": "美国总统特朗普：我认为不必对美国商务部长卢特尼克发布赦免令。",
@@ -29,6 +30,19 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时22分"
+        },
+        {
+          "title": "共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决",
+          "url": "https://wallstreetcn.com/articles/3788371",
+          "source": "华尔街见闻",
+          "ranks": [
+            7,
+            6,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[08时16分 ~ 21时42分]"
         },
         {
           "title": "美国总统特朗普：他们非常政治化，美联储就是高度政治化的。",
@@ -86,19 +100,6 @@
           "time_info": "04时22分"
         },
         {
-          "title": "共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决",
-          "url": "https://wallstreetcn.com/articles/3788371",
-          "source": "华尔街见闻",
-          "ranks": [
-            7,
-            6,
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[08时16分 ~ 14时20分]"
-        },
-        {
           "title": "24小时内，特朗普的一个重大失败",
           "url": "https://news.ifeng.com/c/8ywpRzFbks1",
           "source": "凤凰网",
@@ -135,6 +136,18 @@
           "time_info": "[04时22分 ~ 08时17分]"
         },
         {
+          "title": "特朗普公开批评自己提名的美联储主席：我很失望",
+          "url": "https://news.ifeng.com/c/8yx1nwXCMin",
+          "source": "凤凰网",
+          "ranks": [
+            9,
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[14时20分 ~ 21时42分]"
+        },
+        {
           "title": "特朗普的否决被否决",
           "url": "https://www.toutiao.com/trending/7720350558285070886/",
           "source": "今日头条",
@@ -164,7 +177,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时20分"
         },
@@ -200,17 +213,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时22分"
-        },
-        {
-          "title": "特朗普公开批评自己提名的美联储主席：我很失望",
-          "url": "https://news.ifeng.com/c/8yx1nwXCMin",
-          "source": "凤凰网",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时20分"
         },
         {
           "title": "继美国众议院之后，参议院也推翻总统特朗普“否决爱泼斯坦法案”的做法。",
@@ -252,7 +254,7 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时20分"
         },
@@ -340,7 +342,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时20分"
         }
@@ -348,7 +350,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 10,
+      "match_count": 11,
       "titles": [
         {
           "title": "【早报】深夜全线爆发！美股、原油、黄金集体大涨；英伟达市值，一夜暴增超2万亿元；“大空头”转向做多英伟达",
@@ -394,6 +396,18 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时22分"
+        },
+        {
+          "title": "全球市场年底将迎来1400亿美元买盘 再平衡操作预计促美股上涨",
+          "url": "https://www.cls.cn/detail/2565765",
+          "source": "财联社热门",
+          "ranks": [
+            8,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[14时20分 ~ 21时42分]"
         },
         {
           "title": "美股三大期指集体走高 AI芯片股延续反弹 美光财报即将登场 | 今夜看点",
@@ -442,15 +456,15 @@
           "time_info": "[08时16分 ~ 08时17分]"
         },
         {
-          "title": "全球市场年底将迎来1400亿美元买盘 再平衡操作预计促美股上涨",
-          "url": "https://www.cls.cn/detail/2565765",
-          "source": "财联社热门",
+          "title": "系好安全带，今夜，美股史上最大规模期权到期！",
+          "url": "https://wallstreetcn.com/articles/3788431",
+          "source": "华尔街见闻",
           "ranks": [
-            8
+            7
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "14时20分"
+          "time_info": "21时42分"
         },
         {
           "title": "花旗在美股风向转变前预警风险，称AI泡沫或进入破裂初期",
@@ -470,6 +484,18 @@
       "match_count": 7,
       "titles": [
         {
+          "title": "“数量堪比海中鱼群”！伊朗首次展示霍尔木兹海峡水雷",
+          "url": "https://original.ifeng.com/c/8yx75JPhQPU",
+          "source": "凤凰网",
+          "ranks": [
+            4,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[14时20分 ~ 21时42分]"
+        },
+        {
           "title": "英国政府：外交大臣米利班德将寻求通过外交途径解决伊朗冲突，并恢复霍尔木兹海峡的安全航行。",
           "url": "https://flash.jin10.com/detail/20261218080148181800",
           "source": "金十数据",
@@ -481,24 +507,13 @@
           "time_info": "08时17分"
         },
         {
-          "title": "“数量堪比海中鱼群”！伊朗首次展示霍尔木兹海峡水雷",
-          "url": "https://original.ifeng.com/c/8yx75JPhQPU",
-          "source": "凤凰网",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时20分"
-        },
-        {
           "title": "据半岛电视台：卡塔尔总理表示，多哈将继续在美国和伊朗之间进行调解。",
           "url": "https://flash.jin10.com/detail/20261218134703583800",
           "source": "金十数据",
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时20分"
         },
@@ -557,11 +572,12 @@
           "url": "https://www.zhihu.com/question/2116658830516016963",
           "source": "知乎",
           "ranks": [
-            1
+            1,
+            16
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时20分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[14时20分 ~ 21时42分]"
         },
         {
           "title": "DeepSeekV4.1Flash发布",
@@ -592,9 +608,59 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时20分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "GPT-6.3 Astra 提升这么大，为什么 OpenAI 只加 0.1 不叫 GPT-7？",
+          "url": "https://www.zhihu.com/question/2116592233424085238",
+          "source": "知乎",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时42分"
+        },
+        {
+          "title": "美国四州起诉OpenAI等AI企业",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A&t=31&band_rank=20&Refer=top",
+          "source": "微博",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时16分 ~ 08时17分]"
+        },
+        {
+          "title": "OpenAI 发明了新数学工具”算术张量几何“，是否意味着 2030 菲尔兹奖已经提前锁定一席？",
+          "url": "https://www.zhihu.com/question/2116265796653545099",
+          "source": "知乎",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时22分"
+        },
+        {
+          "title": "具身智能ChatGPT时刻还有多远",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BDChatGPT%E6%97%B6%E5%88%BB%E8%BF%98%E6%9C%89%E5%A4%9A%E8%BF%9C",
+          "source": "bilibili 热搜",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "21时42分"
         }
       ]
     },
@@ -628,34 +694,6 @@
       ]
     },
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "美国四州起诉OpenAI等AI企业",
-          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A&t=31&band_rank=20&Refer=top",
-          "source": "微博",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时16分 ~ 08时17分]"
-        },
-        {
-          "title": "OpenAI 发明了新数学工具”算术张量几何“，是否意味着 2030 菲尔兹奖已经提前锁定一席？",
-          "url": "https://www.zhihu.com/question/2116265796653545099",
-          "source": "知乎",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时22分"
-        }
-      ]
-    },
-    {
       "keyword_group": "美债",
       "match_count": 2,
       "titles": [
@@ -667,8 +705,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[08时16分 ~ 14时20分]"
+          "appearance_count": 4,
+          "time_info": "[08时16分 ~ 21时42分]"
         },
         {
           "title": "美光财报前夕，AI交易回暖，纳指100涨2%，英伟达大涨6%，美债下跌，原油大涨",
