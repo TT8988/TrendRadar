@@ -1,94 +1,11 @@
 {
-  "generated_at": "2026-12-21T00:58:54.210427+08:00",
-  "total_titles_processed": 309,
+  "generated_at": "2026-12-21T04:32:53.305846+08:00",
+  "total_titles_processed": 387,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "特朗普",
-      "match_count": 7,
-      "titles": [
-        {
-          "title": "特朗普：美中关系有史以来最好",
-          "url": "https://www.cls.cn/detail/2566852",
-          "source": "财联社热门",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
-        },
-        {
-          "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
-          "url": "https://wallstreetcn.com/articles/3788518",
-          "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
-        },
-        {
-          "title": "美国参议院共和党人以特朗普提名的上诉法院法官候选人结束法官批准竞跑。",
-          "url": "https://wallstreetcn.com/livenews/3218116",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
-        },
-        {
-          "title": "特朗普夫人发G20晚宴合影，高市早苗几乎“消失”(图)",
-          "url": "https://news.ifeng.com/c/8z0zZFjkAzr",
-          "source": "凤凰网",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
-        },
-        {
-          "title": "特朗普夫人发G20合影高市只露头发",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E4%BA%BA%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91%23&t=31&band_rank=9&Refer=top",
-          "source": "微博",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
-        },
-        {
-          "title": "台湾劳动党人士谈特朗普对台表述",
-          "url": "https://www.toutiao.com/trending/7721313624648188467/",
-          "source": "今日头条",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
-        },
-        {
-          "title": "台舆论称特朗普提中国台湾并非口误",
-          "url": "https://www.toutiao.com/trending/7720812050401771563/",
-          "source": "今日头条",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
-        }
-      ]
-    },
-    {
       "keyword_group": "伊朗",
-      "match_count": 6,
+      "match_count": 11,
       "titles": [
         {
           "title": "据伊朗塔斯尼姆通讯社：在“40天战争”期间，一架阿联酋“幻影”战斗机在格什姆岛上空被伊朗防空系统击落。",
@@ -113,6 +30,17 @@
           "time_info": "00时58分"
         },
         {
+          "title": "美国财长贝森特：几十年来，伊朗政权一直将核野心和代理人战争置于本国人民的基本需求之上。如今，在燃气危机导致学校停课、家家户户断电之际，伊朗人民正在为该政权的腐败、管理不善和本末倒置付出代价。",
+          "url": "https://flash.jin10.com/detail/20261221034727617800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时32分"
+        },
+        {
           "title": "伊朗总统：伊朗正规划替代路线以维持石油出口",
           "url": "https://wallstreetcn.com/livenews/3218114",
           "source": "华尔街见闻-快讯",
@@ -120,8 +48,19 @@
             7
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
+        },
+        {
+          "title": "伊朗政府机构将暂停办公一天以节约能源",
+          "url": "https://flash.jin10.com/detail/20261221030826581800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时58分"
+          "time_info": "04时32分"
         },
         {
           "title": "伊朗汽车爆炸致2人死亡 疑为暗杀事件",
@@ -133,6 +72,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时58分"
+        },
+        {
+          "title": "伊朗官员谈德黑兰附近汽车爆炸事件：“暗杀科学家无法阻止伊朗进步”",
+          "url": "https://flash.jin10.com/detail/20261221030744000800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时32分"
         },
         {
           "title": "巴基斯坦外交部：巴基斯坦驻伊朗外交使团正与伊朗当局保持联系。",
@@ -155,6 +105,134 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时58分"
+        },
+        {
+          "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
+          "url": "https://flash.jin10.com/detail/20261221012146578800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时32分"
+        },
+        {
+          "title": "伊朗革命卫队：两艘违规油轮在霍尔木兹海峡触雷起火 海上警告不容忽视",
+          "url": "https://flash.jin10.com/detail/20261221005527264800",
+          "source": "金十数据",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时32分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "特朗普",
+      "match_count": 9,
+      "titles": [
+        {
+          "title": "特朗普：美中关系有史以来最好",
+          "url": "https://www.cls.cn/detail/2566852",
+          "source": "财联社热门",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
+        },
+        {
+          "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
+          "url": "https://wallstreetcn.com/articles/3788518",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
+        },
+        {
+          "title": "美国参议院共和党人以特朗普提名的上诉法院法官候选人结束法官批准竞跑。",
+          "url": "https://wallstreetcn.com/livenews/3218116",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
+        },
+        {
+          "title": "比尔·阿克曼：为何不将政府持有的房利美和房地美部分股份划入“特朗普账户”，让下一代在为首套房储蓄时能占得先机？假设这些公司将于第一季度上市，我们估计将创造超过4000亿美元的股价价值。",
+          "url": "https://flash.jin10.com/detail/20261221033122233800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时32分"
+        },
+        {
+          "title": "特朗普夫人发G20晚宴合影，高市早苗几乎“消失”(图)",
+          "url": "https://news.ifeng.com/c/8z0zZFjkAzr",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
+        },
+        {
+          "title": "台舆论称特朗普提中国台湾并非口误",
+          "url": "https://www.toutiao.com/trending/7720812050401771563/",
+          "source": "今日头条",
+          "ranks": [
+            17,
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
+        },
+        {
+          "title": "特朗普夫人发G20合影高市只露头发",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E4%BA%BA%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91%23&t=31&band_rank=9&Refer=top",
+          "source": "微博",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时58分"
+        },
+        {
+          "title": "台湾劳动党人士谈特朗普对台表述",
+          "url": "https://www.toutiao.com/trending/7721313624648188467/",
+          "source": "今日头条",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时58分"
+        },
+        {
+          "title": "美媒爆埃森科特周二将向特朗普传递信息：我不会对你说空话",
+          "url": "https://flash.jin10.com/detail/20261221021411583800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时32分"
         }
       ]
     },
@@ -170,8 +248,8 @@
             6
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
         },
         {
           "title": "如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？",
@@ -195,11 +273,12 @@
           "url": "https://www.zhihu.com/question/2117401071240990943",
           "source": "知乎",
           "ranks": [
-            3
+            3,
+            12
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
         }
       ]
     },
@@ -212,11 +291,12 @@
           "url": "https://www.cls.cn/detail/2566881",
           "source": "财联社热门",
           "ranks": [
-            10
+            10,
+            11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时58分"
+          "appearance_count": 2,
+          "time_info": "[00时58分 ~ 04时32分]"
         }
       ]
     }
