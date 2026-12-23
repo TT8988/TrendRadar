@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-12-23T04:16:59.155837+08:00",
-  "total_titles_processed": 309,
+  "generated_at": "2026-12-23T09:08:03.059630+08:00",
+  "total_titles_processed": 477,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 7,
+      "match_count": 18,
       "titles": [
+        {
+          "title": "特朗普与以色列新总理首次面对面会谈",
+          "url": "https://news.ifeng.com/c/8z55LTcj2p5",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
+        },
+        {
+          "title": "以色列总理将送给特朗普一件特殊礼物",
+          "url": "https://news.ifeng.com/c/8z56YlDTCVX",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
+        },
         {
           "title": "特朗普的苦日子要开始了吗？",
           "url": "https://v.ifeng.com/c/8z1uJhPYTXB",
@@ -28,6 +50,39 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时16分"
+        },
+        {
+          "title": "泽连斯基与特朗普通话后发声：感谢",
+          "url": "https://news.ifeng.com/c/8z5Akm6loiE",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
+        },
+        {
+          "title": "以色列新总理将送特朗普特殊礼物",
+          "url": "https://www.toutiao.com/trending/7722271307676519977/",
+          "source": "今日头条",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
+        },
+        {
+          "title": "以色列新总理首访美国，特朗普能给多少“安全感”？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34762409",
+          "source": "澎湃新闻",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
         },
         {
           "title": "特朗普政府降低近海油气租赁的融资担保要求",
@@ -74,6 +129,39 @@
           "time_info": "04时16分"
         },
         {
+          "title": "特朗普：如果伊朗不投降，我们可能会就伊朗问题做出决定。 讨论了对以色列的军事援助问题。以色列不再指望获得军事援助。 土耳其总统埃尔多安站在我这边，所以他也站在以色列这边。 今天没有谈对伊朗的打击行动问题。",
+          "url": "https://wallstreetcn.com/livenews/3219400",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
+        },
+        {
+          "title": "以色列总理艾森科特：与特朗普的会晤很好，讨论了很多问题。",
+          "url": "https://wallstreetcn.com/livenews/3219398",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
+        },
+        {
+          "title": "美国总统特朗普：与以色列总理艾森科特谈了伊朗问题。 不打算立即对伊朗采取任何行动。 内塔尼亚胡尊重艾森科特。 以色列会与叙利亚和谐相处。",
+          "url": "https://wallstreetcn.com/livenews/3219397",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
+        },
+        {
           "title": "特朗普女婿：俄欧达成新安全框架后美才考虑对乌安全保障",
           "url": "https://wallstreetcn.com/livenews/3219305",
           "source": "华尔街见闻-快讯",
@@ -83,6 +171,39 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时16分"
+        },
+        {
+          "title": "特朗普首晤埃森科特，称美国暂无立即对伊行动计划",
+          "url": "https://flash.jin10.com/detail/20261223083947829800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
+        },
+        {
+          "title": "特朗普：以色列今后不再需要美国援助",
+          "url": "https://flash.jin10.com/detail/20261223083906614800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
+        },
+        {
+          "title": "特朗普：美国国会山移交的芯片限制法案可能损害芯片股",
+          "url": "https://wallstreetcn.com/livenews/3219378",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
         }
       ]
     },
@@ -113,22 +234,23 @@
           "time_info": "04时16分"
         },
         {
+          "title": "顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”",
+          "url": "https://wallstreetcn.com/articles/3788650",
+          "source": "华尔街见闻",
+          "ranks": [
+            10,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[04时16分 ~ 09时08分]"
+        },
+        {
           "title": "OpenAI发布关于安全案例处理方式的更新，要求所有研究推理任务均需具备安全案例。",
           "url": "https://flash.jin10.com/detail/20261223032522932800",
           "source": "金十数据",
           "ranks": [
             9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”",
-          "url": "https://wallstreetcn.com/articles/3788650",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -144,6 +266,68 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时16分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 5,
+      "titles": [
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "url": "https://wallstreetcn.com/articles/3788662",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
+        },
+        {
+          "title": "【早报】深夜，英伟达信用评级遭下调；美股存储、半导体板块，全线重挫；原油大涨、黄金收跌",
+          "url": "https://www.cls.cn/detail/2569585",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
+        },
+        {
+          "title": "美股收盘：芯片股重挫 纳指跌逾1%终结四连涨 英伟达信用评级遭下调",
+          "url": "https://www.cls.cn/detail/2569564",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时07分 ~ 09时08分]"
+        },
+        {
+          "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2569423",
+          "source": "财联社热门",
+          "ranks": [
+            5,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[04时16分 ~ 09时08分]"
+        },
+        {
+          "title": "美股股指期货高开，纳指期货涨0.4%，标普500指数期货涨0.16%。",
+          "url": "https://wallstreetcn.com/livenews/3219383",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时08分"
         }
       ]
     },
@@ -215,25 +399,8 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2569423",
-          "source": "财联社热门",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
+          "appearance_count": 3,
+          "time_info": "[04时16分 ~ 09时08分]"
         }
       ]
     }
