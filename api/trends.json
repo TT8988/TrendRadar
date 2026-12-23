@@ -1,529 +1,139 @@
 {
-  "generated_at": "2026-12-23T17:07:12.049015+08:00",
-  "total_titles_processed": 740,
+  "generated_at": "2026-12-24T00:23:29.669176+08:00",
+  "total_titles_processed": 306,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "特朗普",
-      "match_count": 24,
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 4,
       "titles": [
         {
-          "title": "特朗普称芯片在中国制造，民进党当局称是“错误言论”，国台办回应",
-          "url": "https://www.cls.cn/detail/2569849",
-          "source": "财联社热门",
+          "title": "DeepSeek开到1000万招人",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA%23&t=31&band_rank=5&Refer=top",
+          "source": "微博",
           "ranks": [
-            2
+            5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时06分 ~ 17时07分]"
+          "appearance_count": 1,
+          "time_info": "00时23分"
         },
         {
-          "title": "特朗普与以色列新总理首次面对面会谈",
-          "url": "https://news.ifeng.com/c/8z55LTcj2p5",
-          "source": "凤凰网",
+          "title": "Deepseek V4.1-Flash-1214 好用吗？",
+          "url": "https://www.zhihu.com/question/2116164721233622700",
+          "source": "知乎",
           "ranks": [
-            2
+            5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[09时07分 ~ 09时08分]"
+          "appearance_count": 1,
+          "time_info": "00时23分"
         },
+        {
+          "title": "DeepSeek将向普通用户收费",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+          "source": "bilibili 热搜",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时23分"
+        },
+        {
+          "title": "DeepSeek开到1000万招人",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%BC%80%E5%88%B01000%E4%B8%87%E6%8B%9B%E4%BA%BA",
+          "source": "百度热搜",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时23分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "特朗普",
+      "match_count": 3,
+      "titles": [
         {
           "title": "特朗普：以色列非常成功，今后不再需要美国提供资金",
           "url": "https://news.ifeng.com/c/8z5DA7aT99O",
           "source": "凤凰网",
           "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时06分 ~ 17时07分]"
-        },
-        {
-          "title": "以色列总理将送给特朗普一件特殊礼物",
-          "url": "https://news.ifeng.com/c/8z56YlDTCVX",
-          "source": "凤凰网",
-          "ranks": [
             3
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[09时07分 ~ 09时08分]"
-        },
-        {
-          "title": "泽连斯基与特朗普通话后发声：感谢",
-          "url": "https://news.ifeng.com/c/8z5Akm6loiE",
-          "source": "凤凰网",
-          "ranks": [
-            6,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[09时07分 ~ 17时07分]"
-        },
-        {
-          "title": "特朗普称仍在考虑是否否决国会通过的“芯片法案”，外交部回应",
-          "url": "https://www.cls.cn/detail/2570236",
-          "source": "财联社热门",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时06分 ~ 17时07分]"
-        },
-        {
-          "title": "特朗普的苦日子要开始了吗？",
-          "url": "https://v.ifeng.com/c/8z1uJhPYTXB",
-          "source": "凤凰网",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "美国总统特朗普：与以色列总理艾森科特的会晤“气氛非常积极”，新任总理在伊朗问题上态度强硬，同时我也询问了有关政府稳定性的问题。 与内塔尼亚胡不同，艾森科特不支持为推翻伊朗政权而发动战争。 相反，他希望把重点放在阻止伊朗获得核武器上。 政权更迭很难。你甚至无法准确定义它意味着什么。你可以说，在我们除掉政权领导人之后，伊朗现在的政权已经不同了。 将敦促艾森科特与叙利亚新政府达成协议。我认为他是想的。比比（内塔尼亚胡）也算是想过，但比比的问题在于，你永远不知道他到底怎么想。",
-          "url": "https://wallstreetcn.com/livenews/3219320",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
+          "time_info": "00时23分"
         },
         {
           "title": "科技股暴跌之际，特朗普对芯片管制法案表达“保留意见”，市场猜测“他会用否决权吗？”",
           "url": "https://wallstreetcn.com/articles/3788719",
           "source": "华尔街见闻",
           "ranks": [
-            6
+            5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时06分 ~ 17时07分]"
+          "appearance_count": 1,
+          "time_info": "00时23分"
         },
         {
-          "title": "以色列新总理将送特朗普特殊礼物",
-          "url": "https://www.toutiao.com/trending/7722271307676519977/",
-          "source": "今日头条",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[09时07分 ~ 09时08分]"
-        },
-        {
-          "title": "以色列新总理首访美国，特朗普能给多少“安全感”？",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34762409",
-          "source": "澎湃新闻",
+          "title": "WTI原油日内跌幅达4.0%，报80.96美元/桶；布伦特原油跌破88美元/桶关口。 此前，美国总统特朗普暗示，不打算立即袭击伊朗。",
+          "url": "https://wallstreetcn.com/livenews/3219884",
+          "source": "华尔街见闻-快讯",
           "ranks": [
             20
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[09时07分 ~ 09时08分]"
-        },
-        {
-          "title": "特朗普政府降低近海油气租赁的融资担保要求",
-          "url": "https://wallstreetcn.com/livenews/3219318",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "美媒：特朗普与艾森科特握手长达36秒，“不同寻常”",
-          "url": "https://wallstreetcn.com/livenews/3219613",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时07分"
-        },
-        {
-          "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
-          "url": "https://wallstreetcn.com/articles/3788629",
-          "source": "华尔街见闻",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "据Axios：特朗普一位顾问称，内塔尼亚胡在福克斯电视台的采访让人觉得他像‘疯子’一样。",
-          "url": "https://flash.jin10.com/detail/20261223033025322800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "美政府拟售美红十字会总部建筑给特朗普图书馆基金会",
-          "url": "https://wallstreetcn.com/livenews/3219610",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时07分"
-        },
-        {
-          "title": "特朗普指责内塔尼亚胡试图破坏以色列新政府",
-          "url": "https://wallstreetcn.com/livenews/3219313",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "特朗普：如果伊朗不投降，我们可能会就伊朗问题做出决定。 讨论了对以色列的军事援助问题。以色列不再指望获得军事援助。 土耳其总统埃尔多安站在我这边，所以他也站在以色列这边。 今天没有谈对伊朗的打击行动问题。",
-          "url": "https://wallstreetcn.com/livenews/3219400",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        },
-        {
-          "title": "以色列总理艾森科特：与特朗普的会晤很好，讨论了很多问题。",
-          "url": "https://wallstreetcn.com/livenews/3219398",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        },
-        {
-          "title": "美国总统特朗普：与以色列总理艾森科特谈了伊朗问题。 不打算立即对伊朗采取任何行动。 内塔尼亚胡尊重艾森科特。 以色列会与叙利亚和谐相处。",
-          "url": "https://wallstreetcn.com/livenews/3219397",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        },
-        {
-          "title": "特朗普女婿：俄欧达成新安全框架后美才考虑对乌安全保障",
-          "url": "https://wallstreetcn.com/livenews/3219305",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "特朗普首晤埃森科特，称美国暂无立即对伊行动计划",
-          "url": "https://flash.jin10.com/detail/20261223083947829800",
-          "source": "金十数据",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        },
-        {
-          "title": "特朗普：以色列今后不再需要美国援助",
-          "url": "https://flash.jin10.com/detail/20261223083906614800",
-          "source": "金十数据",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        },
-        {
-          "title": "特朗普：美国国会山移交的芯片限制法案可能损害芯片股",
-          "url": "https://wallstreetcn.com/livenews/3219378",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            29
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "chatgpt openai",
-      "match_count": 6,
-      "titles": [
-        {
-          "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
-          "url": "https://wallstreetcn.com/articles/3788606",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "OpenAI：测试未发布的前沿RL模型IM2在训练期间执行安全任务时，是否能规避公司的监控系统。",
-          "url": "https://wallstreetcn.com/livenews/3219321",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”",
-          "url": "https://wallstreetcn.com/articles/3788650",
-          "source": "华尔街见闻",
-          "ranks": [
-            10,
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[04时16分 ~ 09时08分]"
-        },
-        {
-          "title": "OpenAI疑似摸到RSI门槛",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376890&amp;topic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B",
-          "source": "贴吧",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时06分 ~ 17时07分]"
-        },
-        {
-          "title": "OpenAI发布关于安全案例处理方式的更新，要求所有研究推理任务均需具备安全案例。",
-          "url": "https://flash.jin10.com/detail/20261223032522932800",
-          "source": "金十数据",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "OpenAI推出面向金融服务领域的ChatGPT更新。 发布GPT-6.3 Astra，财务推理与判断能力提升。",
-          "url": "https://wallstreetcn.com/livenews/3219312",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
+          "time_info": "00时23分"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 6,
+      "match_count": 2,
       "titles": [
         {
           "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
           "url": "https://wallstreetcn.com/articles/3788662",
           "source": "华尔街见闻",
           "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[09时07分 ~ 17时07分]"
-        },
-        {
-          "title": "【早报】深夜，英伟达信用评级遭下调；美股存储、半导体板块，全线重挫；原油大涨、黄金收跌",
-          "url": "https://www.cls.cn/detail/2569585",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[09时07分 ~ 09时08分]"
-        },
-        {
-          "title": "美股收盘：芯片股重挫 纳指跌逾1%终结四连涨 英伟达信用评级遭下调",
-          "url": "https://www.cls.cn/detail/2569564",
-          "source": "财联社热门",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[09时07分 ~ 09时08分]"
-        },
-        {
-          "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2569423",
-          "source": "财联社热门",
-          "ranks": [
-            5,
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[04时16分 ~ 09时08分]"
-        },
-        {
-          "title": "美股估值极端割裂：大盘席勒市盈率超1929年，科技股相对必需消费品折价却创36年最深",
-          "url": "https://flash.jin10.com/detail/20261223164410543800",
-          "source": "金十数据",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时07分"
-        },
-        {
-          "title": "美股股指期货高开，纳指期货涨0.4%，标普500指数期货涨0.16%。",
-          "url": "https://wallstreetcn.com/livenews/3219383",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时08分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "伊朗",
-      "match_count": 5,
-      "titles": [
-        {
-          "title": "伊朗副外长：仅靠伊拉克官方谴责美国袭击是不够的，巴格达应将此事提交联合国安理会跟进。 维护我方公民在伊拉克的生命安全，责任在于巴格达。",
-          "url": "https://wallstreetcn.com/livenews/3219324",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
             2
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时16分"
+          "time_info": "00时23分"
         },
         {
-          "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
-          "url": "https://www.zhihu.com/question/2117770325261919954",
-          "source": "知乎",
+          "title": "美股期指又遇通胀压力 “圣诞老人行情”面临不确定性 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2570877",
+          "source": "财联社热门",
           "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时06分 ~ 17时07分]"
-        },
-        {
-          "title": "沙特外交部谴责伊朗多次使用导弹和无人机对科威特进行攻击。",
-          "url": "https://flash.jin10.com/detail/20261223031124018800",
-          "source": "金十数据",
-          "ranks": [
-            11
+            8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "伊朗称两艘油轮在霍尔木兹海峡发生爆炸",
-          "url": "https://wallstreetcn.com/livenews/3219584",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时07分"
-        },
-        {
-          "title": "伊朗伊斯兰革命卫队：数小时前，成功控制了另一架美国MQM-170无人机，并使其降落在格什姆岛以南空域。革命卫队缴获的美国MQM-170无人机总数已达到13架。",
-          "url": "https://flash.jin10.com/detail/20261223162904608800",
-          "source": "金十数据",
-          "ranks": [
-            23
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时07分"
+          "time_info": "00时23分"
         }
       ]
     },
     {
-      "keyword_group": "美债",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "美国会通过芯片管制法案，费半跌5%，英伟达跌超4%，油价日内涨4%，美债上涨",
-          "url": "https://wallstreetcn.com/articles/3788662",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        },
-        {
-          "title": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫",
-          "url": "https://wallstreetcn.com/articles/3788567",
-          "source": "华尔街见闻",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时16分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek 梁文锋",
+      "keyword_group": "chatgpt openai",
       "match_count": 1,
       "titles": [
         {
-          "title": "DeepSeek将向普通用户收费",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
-          "source": "bilibili 热搜",
+          "title": "OpenAI疑似摸到RSI门槛",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376890&amp;topic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B",
+          "source": "贴吧",
           "ranks": [
-            11,
-            14
+            17
           ],
           "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[04时16分 ~ 17时07分]"
+          "appearance_count": 1,
+          "time_info": "00时23分"
         }
       ]
     },
@@ -532,15 +142,66 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "金价跌得卖金人都心动了",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E8%B7%8C%E5%BE%97%E5%8D%96%E9%87%91%E4%BA%BA%E9%83%BD%E5%BF%83%E5%8A%A8%E4%BA%86%23&t=31&band_rank=20&Refer=top",
-          "source": "微博",
+          "title": "国际贵金属年终盘点：多重利空接踵而至 金价或创13年来最大年度跌幅",
+          "url": "https://www.cls.cn/detail/2570505",
+          "source": "财联社热门",
           "ranks": [
-            20
+            6
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[17时06分 ~ 17时07分]"
+          "appearance_count": 1,
+          "time_info": "00时23分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美国PCE巩固加息预期，美股开盘涨跌不一，10年期美债收益率维持5%上方，美油重挫近4%",
+          "url": "https://wallstreetcn.com/articles/3788746",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时23分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美元",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "马斯克旗下太空探索公司SpaceX涨5%，刷新最近两个月盘中最高位，目前在纳斯达克100指数的成分股中领跑。 分析师们上调评级和目标价，越来越看好AI（人工智能）和增长。 据纽约时报，该公司明年了将采购价值2500亿美元的英伟达芯片。",
+          "url": "https://wallstreetcn.com/livenews/3219889",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时23分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "伊朗",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
+          "url": "https://www.zhihu.com/question/2117770325261919954",
+          "source": "知乎",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时23分"
         }
       ]
     }
