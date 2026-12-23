@@ -1,11 +1,371 @@
 {
-  "generated_at": "2026-12-24T00:23:29.669176+08:00",
-  "total_titles_processed": 306,
+  "generated_at": "2026-12-24T05:52:34.312278+08:00",
+  "total_titles_processed": 417,
   "failed_sources": [],
   "trends": [
     {
+      "keyword_group": "chatgpt openai",
+      "match_count": 13,
+      "titles": [
+        {
+          "title": "OpenAI称放缓其AI能力提升速度 呼吁制定统一的AI能力上限",
+          "url": "https://flash.jin10.com/detail/20261224051153548800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI疑似摸到RSI门槛",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376890&amp;topic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B",
+          "source": "贴吧",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
+        },
+        {
+          "title": "OpenAI创始人奥尔特曼：提议设立一个机构，保护人们免受人工智能可能造成的严重伤害，并确保人们能够获得这项技术及其带来的益处。",
+          "url": "https://flash.jin10.com/detail/20261224050201127800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI创始人奥尔特曼：联邦人工智能机构应为强大的人工智能系统设定统一的能力上限，并对突破这些上限提出安全论证要求。",
+          "url": "https://flash.jin10.com/detail/20261224050157525800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI创始人奥尔特曼：已大幅放缓AI能力提升速度，以聚焦安全与保障。",
+          "url": "https://flash.jin10.com/detail/20261224050151059800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI创始人奥尔特曼：联邦人工智能机构应只专注于少数几家开发最先进人工智能系统的公司。",
+          "url": "https://flash.jin10.com/detail/20261224050048256800",
+          "source": "金十数据",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI创始人奥尔特曼：提议设立一个具有双重使命的联邦机构，保护人们免受人工智能可能造成的伤害，并确保人们能够获得相关技术。",
+          "url": "https://flash.jin10.com/detail/20261224050005610800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI首席执行官Altman：随着超级智能问世，联邦政府给出清晰指引，将惠及美国民众以及整个行业。统一的安全标准尤其重要，能够引导前沿领域的决策与风险管理，让产业生态的运行更具可预期性。为此，我们提议设立一家联邦机构，承担双重职责：保护民众免受人工智能可能带来的重大伤害，同时确保世界各地的人们能够充分获取这项技术及其红利。",
+          "url": "https://wallstreetcn.com/livenews/3220001",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI首席执行官Altman：OpenAI 的安全承诺并不取决于政府是否、以及如何监管人工智能。我们主动大幅放缓能力迭代速度，优先聚焦安全保障。我们认为，无论是 OpenAI 还是整个行业，继续研发更高智能的模型，核心前提是其安全论证具备可信度。",
+          "url": "https://wallstreetcn.com/livenews/3220000",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI创始人奥尔特曼：坚信国家层面的框架优于各州各自为政的做法。",
+          "url": "https://flash.jin10.com/detail/20261224045820601800",
+          "source": "金十数据",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI首席执行官Altman：OpenAI对安全的承诺不取决于政府是否监管人工智能，也不取决于政府如何监管。",
+          "url": "https://wallstreetcn.com/livenews/3219999",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI创始人奥尔特曼：OpenAI对安全的承诺不取决于政府是否监管人工智能，也不取决于如何监管。",
+          "url": "https://flash.jin10.com/detail/20261224045706565800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "OpenAI首席执行官Altman：我们提出如下原则。 1、该机构应只针对少数研发最先进人工智能系统的企业，并且仅监管那些具备造成灾难性伤害潜力的系统。 2、为顶尖人工智能系统设定统一的能力上限；若要突破上限，必须提交安全论证（评估维度可包含模型综合智能水平、特定能力指标、模型对齐可信度以及数据中心安全状况）。机构有权对被监管企业的研发过程开展核查，并配套相应保障机制，保证评估人员客观中立、可追责。 3、长远来看，我们认为该机构需要设定人工智能相对人类的智能上限，确保人类始终掌握未来的主导权（随着人类能力提升，这类上限可逐步上调）。之所以倾向设立专门机构，是因为技术与基础科学迭代速度极快，固定成文的立法很难形成长期有效的规则，当然其他立法路径也具备可行性。 4、我们坚定认为，全国统一框架优于各州各自为政。在缺少联邦统一框架的情况下，鉴于当下的关键形势，我们会继续与加州及其他州沟通，制定可行方案，同时尊重联邦政府对美国核心经济领域以及国家安全事务的管辖权。 5、这家联邦机构最终应当牵头制定国际标准，推动超级智能的安全、可靠发展，让其红利广泛普惠。",
+          "url": "https://wallstreetcn.com/livenews/3219998",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 10,
+      "titles": [
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "url": "https://wallstreetcn.com/articles/3788662",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
+        },
+        {
+          "title": "金十图示：2026年12月23日（周三）美股热门股票行情一览（美股收盘）",
+          "url": "https://flash.jin10.com/detail/20261224050528580800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "大豆基金收涨1.5%，与纳指ETF领跑美股大类资产类ETF，布油基金跌3%",
+          "url": "https://wallstreetcn.com/livenews/3220015",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "美股期指又遇通胀压力 “圣诞老人行情”面临不确定性 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2570877",
+          "source": "财联社热门",
+          "ranks": [
+            8,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
+        },
+        {
+          "title": "金十图示：2026年12月23日（周三）热门中概股行情一览（美股收盘）",
+          "url": "https://flash.jin10.com/detail/20261224050517893800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "周三（12月23日），半导体ETF收涨1.76%，领跑美股行业ETF，全球航空业ETF涨1.41%，工业指数ETF、科技行业ETF、全球科技股指数ETF至少涨1.16%，网络股指数ETF涨0.48%，可选消费ETF涨0.26%，能源业ETF涨0.15%。",
+          "url": "https://wallstreetcn.com/livenews/3220007",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "美股收盘：三大股指收涨 稀土概念股尾盘跳水",
+          "url": "https://flash.jin10.com/detail/20261224050134648800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "纳斯达克金龙中国指数收跌0.02%，报5490.88点，绝大部分时间处于下跌状态，美股盘初冲高回落、尾盘再度短暂转涨。 ETF中，中国科技指数ETF（CQQQ）收跌0.33%，中概互联网指数ETF（KWEB）收涨0.95%。XtrackersHarvest中证50（ASHS）收跌1.38%，德银嘉实沪深300指数ETF（ASHR）收跌0.31%。MSCI新兴市场ex中国ETF（EMXC）收涨0.39%。",
+          "url": "https://wallstreetcn.com/livenews/3219997",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "美股稀土概念股大幅跳水，美国稀土公司(USAR.O)涨幅收窄至3%，Mp Materials(MP.N)转跌。",
+          "url": "https://flash.jin10.com/detail/20261224045538118800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "稀土概念股MP材料跌超4%，在美股尾盘刷新日低。",
+          "url": "https://wallstreetcn.com/livenews/3219993",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "特朗普",
+      "match_count": 8,
+      "titles": [
+        {
+          "title": "特朗普：以色列非常成功，今后不再需要美国提供资金",
+          "url": "https://news.ifeng.com/c/8z5DA7aT99O",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
+        },
+        {
+          "title": "科技股暴跌之际，特朗普对芯片管制法案表达“保留意见”，市场猜测“他会用否决权吗？”",
+          "url": "https://wallstreetcn.com/articles/3788719",
+          "source": "华尔街见闻",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
+        },
+        {
+          "title": "美国总统特朗普：希望伊朗能乖乖的。否则，我们就彻底解决他们。他们已经走到尽头了。",
+          "url": "https://flash.jin10.com/detail/20261224052754242800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "美国总统特朗普：将降低肥料成本，在美国生产肥料。",
+          "url": "https://wallstreetcn.com/livenews/3220020",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "美国总统特朗普称赞众议院民主党领袖杰弗里斯。",
+          "url": "https://wallstreetcn.com/livenews/3220017",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "美国总统特朗普：自商务部长卢特尼克到国会山作证以来，股市出现上涨。",
+          "url": "https://wallstreetcn.com/livenews/3220016",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "美国总统特朗普：希望伊朗会安分守己。",
+          "url": "https://wallstreetcn.com/livenews/3220011",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
+        },
+        {
+          "title": "WTI原油日内跌幅达4.0%，报80.96美元/桶；布伦特原油跌破88美元/桶关口。 此前，美国总统特朗普暗示，不打算立即袭击伊朗。",
+          "url": "https://wallstreetcn.com/livenews/3219884",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时23分"
+        }
+      ]
+    },
+    {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "DeepSeek开到1000万招人",
@@ -34,11 +394,12 @@
           "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
           "source": "bilibili 热搜",
           "ranks": [
-            12
+            12,
+            11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
         },
         {
           "title": "DeepSeek开到1000万招人",
@@ -50,90 +411,74 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时23分"
+        },
+        {
+          "title": "DeepSeek开始收费 普通用户要花多少",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%BC%80%E5%A7%8B%E6%94%B6%E8%B4%B9+%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E8%A6%81%E8%8A%B1%E5%A4%9A%E5%B0%91",
+          "source": "百度热搜",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时52分"
         }
       ]
     },
     {
-      "keyword_group": "特朗普",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "特朗普：以色列非常成功，今后不再需要美国提供资金",
-          "url": "https://news.ifeng.com/c/8z5DA7aT99O",
-          "source": "凤凰网",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
-        },
-        {
-          "title": "科技股暴跌之际，特朗普对芯片管制法案表达“保留意见”，市场猜测“他会用否决权吗？”",
-          "url": "https://wallstreetcn.com/articles/3788719",
-          "source": "华尔街见闻",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
-        },
-        {
-          "title": "WTI原油日内跌幅达4.0%，报80.96美元/桶；布伦特原油跌破88美元/桶关口。 此前，美国总统特朗普暗示，不打算立即袭击伊朗。",
-          "url": "https://wallstreetcn.com/livenews/3219884",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
+      "keyword_group": "美债",
       "match_count": 2,
       "titles": [
         {
-          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
-          "url": "https://wallstreetcn.com/articles/3788662",
+          "title": "美国PCE巩固加息预期，美股开盘涨跌不一，10年期美债收益率维持5%上方，美油重挫近4%",
+          "url": "https://wallstreetcn.com/articles/3788746",
           "source": "华尔街见闻",
           "ranks": [
-            2
+            4,
+            3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
         },
         {
-          "title": "美股期指又遇通胀压力 “圣诞老人行情”面临不确定性 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2570877",
-          "source": "财联社热门",
+          "title": "三菱日联：明年美债2y或因美联储转向降息而降至3.75%",
+          "url": "https://flash.jin10.com/detail/20261224044116834800",
+          "source": "金十数据",
           "ranks": [
-            8
+            24
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时23分"
+          "time_info": "05时52分"
         }
       ]
     },
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 1,
+      "keyword_group": "伊朗",
+      "match_count": 2,
       "titles": [
         {
-          "title": "OpenAI疑似摸到RSI门槛",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376890&amp;topic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B",
-          "source": "贴吧",
+          "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
+          "url": "https://www.zhihu.com/question/2117770325261919954",
+          "source": "知乎",
           "ranks": [
-            17
+            16
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
+        },
+        {
+          "title": "中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮爆炸，油价大涨4%",
+          "url": "https://wallstreetcn.com/articles/3788702",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时23分"
+          "time_info": "05时52分"
         }
       ]
     },
@@ -146,28 +491,12 @@
           "url": "https://www.cls.cn/detail/2570505",
           "source": "财联社热门",
           "ranks": [
-            6
+            6,
+            8
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "美国PCE巩固加息预期，美股开盘涨跌不一，10年期美债收益率维持5%上方，美油重挫近4%",
-          "url": "https://wallstreetcn.com/articles/3788746",
-          "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
+          "appearance_count": 2,
+          "time_info": "[00时23分 ~ 05时52分]"
         }
       ]
     },
@@ -181,23 +510,6 @@
           "source": "华尔街见闻-快讯",
           "ranks": [
             14
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时23分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "伊朗",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "伊朗现在是什么情况，它要和美国耗到什么时候，是想放弃自己所有的盟友吗？",
-          "url": "https://www.zhihu.com/question/2117770325261919954",
-          "source": "知乎",
-          "ranks": [
-            16
           ],
           "is_new": false,
           "appearance_count": 1,
